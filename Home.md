@@ -164,5 +164,23 @@ verkko-osoite on 192.168.0.0 ja levitysosoite 192.168.3.255.
 Esim. verkkojen 192.168.1.0 ja 192.168.2.0 yhdistäminen ei ole mahdollista. Suuremman 
 osoitesarjan jakaminen pienempiin verkkoihin on paljon helpompaa. Yliverkotuksessa
 kannattaa käyttää verkkolaskinta, koska se estää väärien verkkojen yhdistämiset.
+
+## Julkiset ja yksityiset osoitteet
+Internetissä tapahtuvassa liikenteessä IP-osoite on ostettava ha rekisteröitävä
+organisaatiolle. Julkisesti näkyvillä palvelimilla ja organisaation Internettiin
+yhdistävällä reititimellä pitää olla tällainen **julkinen (public)** osoite.
+Organisaatioiden sisäisissä verkoissa sen sijaan käytetään **yksityisiä (private)**
+osoitteita, joita kukaan ei omista. Nämä osoitteet muutetaan Internettiin 
+suuntautuvassa liikenteessä julkisiksi osoitteiksi **osoitteenkääntöpalvelun (NAT, 
+Network Address Translation)** avulla. Yksityisiä osoitteita kutsutaan myös 
+**Intranet** osoitteiksi. Käytettävissä olevat yksityisosoitteet ilmenevät 
+seuraavasta taulukosta:
+
+| Luokka | Sarjat | 
+|---|---|
+A | 10.0.0.0/8
+B | 172.16.0.0/16 - 172.31.0.0/16
+C | 192.168.0.0/24 - 192.168.255.0/24
+
  
 ### Looginen ja fyysinen osoite
