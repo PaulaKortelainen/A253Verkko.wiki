@@ -185,4 +185,23 @@ B | 172.16.0.0/16 - 172.31.0.0/16
 C | 192.168.0.0/24 - 192.168.255.0/24
 
  
-### Looginen ja fyysinen osoite
+# Looginen ja fyysinen osoite
+Kun tietokone haluaa lähettää dataa toiselle tietokoneella, se selvittää ensin ovatko IP-osoitteet
+samassa verkossa vai eri verkoissa.
+
+## Lähettäjä ja vastaanottaja samassa verkossa
+
+1. Verrataan omaa IP-osoitetta ja maskia toisen koneen IP-osoitteeseen ja _omaan_ maskiin.
+2. Jos tuloksena on sama verkko-osa, ollaan samassa verkossa, jolloin lähettäminen onnistuu 
+suoraan.
+3. Selvitetään **ARP-kyselyllä**, mikä on vastaanottavan koneen fyysinen osoite.
+4. Lähetetään viesti saatuun fyysiseen osoitteeseen
+
+## Lähettäjä ja vastaanottaja eri verkoissa
+
+1. Verrataan omaa IP-osoitetta ja maskia toisen koneen IP-osoitteeseen ja _omaan_ maskiin.
+2. Jos tulos ei ole sama, vastaanottaja on toisessa verkossa ja paketti pitää lähettää lähimmälle
+reitittimelle eli ns. oletusyhdyskäytävällle.
+3. Katsotaan omista asetuksista, mikä on tämän reitittimen IP-osoite
+4. Kysytään ARP-kyselyllä reitittimen fyysinen osoite
+5. Lähetetään paketti reitittimen ilmoittamaan fyysiseen osoitteeseen.
