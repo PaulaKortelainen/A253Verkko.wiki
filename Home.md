@@ -147,6 +147,8 @@ ainoastaan 2 bittiä.
 * `10` koneosoite, 2 desimaalilukuna
 * `11` suunnattu levitysosoite, 3 desimaalilukuna 
 
+![Kotiverkko drawio](https://github.com/user-attachments/assets/f8a16f97-1c97-43f8-809d-2a8fe204a3aa)
+
 ### Yliverkotus
 Yliverkotuksessa (supernetting) yhdistetään peräkkäisiä osoitesarjoja toisiinsa.
 Yleensä tätä tehdään C-luokkien osoitteilla. Esim. käytössä on 192.168. -alkuisia
