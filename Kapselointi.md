@@ -20,7 +20,7 @@ TCP on tarkoitettu suurempien ja luotettavuutta vaativien datasiirto-operaatioid
 UDP taas on suunniteltu lyhyiden viestien lähettämiseen. 
 
 Internet-kerros huolehtii reitityksestä IP-osoitteiden verkko-osan perusteella. **ICMP (Internet Control Message Protocol)** mahdollistaa verkon aktiivilaitteiden ja tarvittaessa tietokoneiden
-asetusten muuttamisen tai muutoksista ilmoittamisen. **PING-sovellus (Package Internet Gropher) 
+asetusten muuttamisen tai muutoksista ilmoittamisen. **PING-sovellus (Package Internet Gropher)** 
 käyttää ICMP-protokollaa. **IGMP (Internet Group Management Protocol)** mahdollistaa 
 ryhmäosoitteiden ylläpidon (D-luokan osoitteet). **GRE (Generic Routing Encapsulation) mahdollistaa
 erilaisten VPN-ratkaisujen (Virtual Private Network) toiminnan.
