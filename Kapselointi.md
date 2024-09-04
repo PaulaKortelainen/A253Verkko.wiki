@@ -46,3 +46,6 @@ muodostuu kahden tiedon IP-osoitteen ja porttinumeron perusteella. Palvelinsovel
 porttinumero. Esim. web-sovellusten http:n porttinumero on 80, SQL Serverin 1433. Asiakasohjelma, kuten selain käyttää
 dynaamisia porttinumeroita, eli jotain vapaata numeroa, joka ei ole käytössä. Kun selain muodostaa yhteyden web-palvelimeen sen IP-osoitteen ja TCP-porttinumeron `80` perusteella. Samalla se ilmoittaa oman IP-osoitteensa IP-datagramissa ja sen portin numeron, johon ladatun sivun
 TCP-segmentin lähettäjän porttinumeron avulla.
+
+Porttinumeroita voi tarkastella komennolla `netstat`, se kertoo, mitä soketteja on käytössä. Palvelimen portit eli ns. 
+kuuntelevat portit voi selvittää komennolla `netstat -a`
