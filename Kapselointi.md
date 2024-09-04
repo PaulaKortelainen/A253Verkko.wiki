@@ -15,6 +15,7 @@ protokollien toimintaan muuten kuin palomuurisääntöjen yhteydessä.
 
 Kuljetuskerroksella toimii kaksi protokollaa: **TCP (Transmission Control Protocol)** ja **UDP (User Datagram Protocol)**. Niiden tehtävänä
 on pilkkoa asiakkaan ja palvelimen välinen datavirta järkevän kokoisiin tiedonsiirtoyksiköihin (protocol data unit) eli ns. paketteihin (packet). 
+Kuljetuskerroksen tiedoista tärkein on porttinumero (port number), joka kertoo pakettia lähettävän ja vastaanottavan ohjelman.
 
 TCP on tarkoitettu suurempien ja luotettavuutta vaativien datasiirto-operaatioiden suorittamiseen
 UDP taas on suunniteltu lyhyiden viestien lähettämiseen. 
@@ -24,6 +25,9 @@ asetusten muuttamisen tai muutoksista ilmoittamisen. **PING-sovellus (Package In
 käyttää ICMP-protokollaa. **IGMP (Internet Group Management Protocol)** mahdollistaa 
 ryhmäosoitteiden ylläpidon (D-luokan osoitteet). **GRE (Generic Routing Encapsulation)** mahdollistaa
 erilaisten VPN-ratkaisujen (Virtual Private Network) toiminnan.
+
+Kuljetuskerroksen porttinumero ja IP-osoite muodostavat yhdessä ns. **soketin (socket)**, joka yksilöi asiakkaan ja
+palvelimen välisen yhteyden.
 
 Liityntäkerrosten Ethernet-protokolla tarjoaa fyysiset MAC-osoitteet lähiverkkokäyttöön ja sen
 avulla varmistetaan, että vastaanotetut datapaketit ovat ehjiä. 
