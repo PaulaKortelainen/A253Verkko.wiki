@@ -266,4 +266,8 @@ käytetään heksadesimaalinumeroita. 8 1-bittiä on heksadesimaalimuodossa `ff`
 
 > :bulb: Lukujärjestelmät mahdollistavat bittikuvioiden esittämisen lyhyemmästä muodossa. 
 Binääriluvut kantaluku 2, numerot 1 ja 0. Desimaaliluvut kantaluku 10, numerot 0-9, 
-heksadesimaaliluvut kantaluku 16, numerot 0 - F. `0101` <sub>b</sub> desimaalilukuna on 2<sub>0</sup> + 2<sub>0</sup> = 5
+heksadesimaaliluvut kantaluku 16, numerot 0 - F. `0101` <sub>b</sub> desimaalilukuna on 
+2<sup>0</sup> + 2<sup>2</sup> = 5. Kymmenjärjestelmässä lasketaan aivan samalla tavalla, esim. luku
+`123` on 3 x 10<sup>2</sup> + 2 x 10<sup>1</sup> + 1 x 10<sup>100</sup> eli 3 + 20 + 100. 
+`11`<sub>x</sub> on desimaalilukuna 0 x 16<sup>0</sup> + 1 x 16<sup>1</sup> = 16. `3C`<sub>x</sub> 
+-> 12 x 16<sub>0</sub> + 3 x 16<sub>1</sub> = 12 + 48 = 60
