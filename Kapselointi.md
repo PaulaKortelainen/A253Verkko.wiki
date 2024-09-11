@@ -112,7 +112,8 @@ jossa kaikki sisäverkon koneet käyttävät internet liikenteessä reitittimen 
 muutettua porttinumeroa. Tästä saatetaan käyttää myös lyhennettä PAT (Port Address Translation). Arkikielessä terminä
 on yleensä pelkkä NAT.
 
-![Socketit-Page-2 drawio](https://github.com/user-attachments/assets/b1655225-f975-458c-95d4-1557803ec708)
+![Socketit-Page-2 drawio](https://github.com/user-attachments/assets/f0ffdeb4-0d55-40a5-8f00-6a71b3e9dd94)
+
 
 Kuvassa NAPT-palvelu luo uudet soketit paluupaketteja varten. Niissä vastaanottajana on Reititin-NAPT palvelimen
 julkinen IP-osoite ja jokainen yhteys saa uuden porttinumeron, esim 10 000 eteenpäin. Yhteyksien ylläpito perustuu 
