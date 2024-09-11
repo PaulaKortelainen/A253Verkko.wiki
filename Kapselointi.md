@@ -91,4 +91,7 @@ kuuntelevat portit voi selvittää komennolla `netstat -a`
 - Jos tilanne on `CLOSE_WAIT` niin yhteyden aloittaja on ilmoittanut katkaisevansa yhteyden, mutta odottaa toisen pään ilmoittavan myös yhteyden katkaisemisesta.
 
 - Jos tilanne on `LISTENING` niin se kertoo, että koneessa on palvelinsovellus, joka käyttää porttia ja ottaa vastaan yhteyksiä ulkopuolelta.
+
+
  
+![Socketit drawio](https://github.com/user-attachments/assets/790a241a-87b2-4426-8fdf-a1e7d6510a70)
