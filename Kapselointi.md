@@ -95,3 +95,9 @@ kuuntelevat portit voi selvittää komennolla `netstat -a`
 
  
 ![Socketit drawio](https://github.com/user-attachments/assets/790a241a-87b2-4426-8fdf-a1e7d6510a70)
+
+Työaseman täytyy tietää palvelimen IP-osoite ja palvelinohjelman käyttämä kuljetusprotokolla (TCP tai UDP) ja
+porttinumero. Ensimmäisen viestin yhteydessä palvelin saa tietää, mihin porttiin ja IP-osoitteeseen työasemalle 
+vastataan (return socket). Työaseman porttinumerot ovat **dynaamisia**, joka tarkoittaa sitä, että portiksi valitaan
+jokin yli 1024 oleva portti, joka ei ole muussa käytössä sillä hetkellä. Käytännössä numerot ovat Windows-koneissa yli
+10 000.
