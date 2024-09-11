@@ -119,7 +119,7 @@ Kuvassa NAPT-palvelu luo uudet soketit paluupaketteja varten. Niissä vastaanott
 julkinen IP-osoite ja jokainen yhteys saa uuden porttinumeron, esim 10 000 eteenpäin. Yhteyksien ylläpito perustuu 
 yksinkertaiseen taulukkoon:
 
-| Alkuperäinen Lähettäjä | Alkuperäinen Vastaanottaja | Muutettu Lähettäjä | Muutettu Vastaanottaja |
+| Alkuperäinen Lähettäjä | Alkuperäinen Vastaanottaja | Muutettu Lähettäjä (dynaaminen) | Muutettu Vastaanottaja |
 |---|---|---|---|
 192.168.253.100 : 32101 | 135.181.140.230 : 447 | 83.138.183.2 : 10001 | 135.181.140.230 : 447
 192.168.153.150 : 12550 | 135.181.140.230 : 447 | 83.138.183.2 : 10002 | 135.181.140.230 : 447
@@ -128,5 +128,14 @@ Taulukossa ei todellisuudessa muuteta vastaanottajan sokettia. Protokolla mahdol
 ja portit voidaan piilottaa käyttäjiltä. Tätä ominaisuutta ei juurikaan nykyaikana enää käytetä. Tämä on esimerkki ns. dynaamisen osoitteen
 käännöstä, jolla mahdollistetaan asiakkaiden (työasemien) käyttäminen yksityisistä (intranet) osoitteista. Tarvittaessa voidaan myös tehdä ns. staattinen
 osoitteenkääntö, jossa palvelin on sisäverkossa ja käyttää intranet-osoitetta.
+
+| Alkuperäinen Lähettäjä | Alkuperäinen Vastaanottaja | Muutettu Lähettäjä | Muutettu Vastaanottaja (staattinen) |
+|---|---|---|---|
+0.0.0.0 : 0 | 83.138.183.2 : 80 | 0.0.0.0 : 0 | 192.168.253.10 : 8080
+0.0.0.0 : 0 | 83.138.183.2 : 447 | 0.0.0.0 : 0 | 192.168.253.10 : 447
+
+Edellisessä esimerkissä sisäverkon koneeseen `192.168.253.10` on asennettu web-palvelin, joka käyttää http-porttia TCP-porttia `8080` ja https-
+porttina vakioporttia `447`. Merkintä `0.0.0.0` tarkoittaa mitä tahansa IP-osoitetta. Samoin portti `0` tarkoittaa mitä tahansa porttia. Merkintä `255.255.255.255` taas tarkoittaa kaikkia IP-osoitteita. Lisäksi on hyvä muistaa, että A-luokan osoitesarja `127.0.0.0/8` on tarkoitettu 
+tietokoneen sisäiseen käyttöön, vaikka siitä käytetään vain **loopback**-osoitetta `127.0.0.1`. 
 
 
