@@ -100,7 +100,7 @@ Työaseman täytyy tietää palvelimen IP-osoite ja palvelinohjelman käyttämä
 porttinumero. Ensimmäisen viestin yhteydessä palvelin saa tietää, mihin porttiin ja IP-osoitteeseen työasemalle 
 vastataan (return socket). Työaseman porttinumerot ovat **dynaamisia**, joka tarkoittaa sitä, että portiksi valitaan
 jokin yli 1024 oleva portti, joka ei ole muussa käytössä sillä hetkellä. Käytännössä numerot ovat Windows-koneissa yli
-10 000.
+10 000. Soketit esitetään usein muodossa _IP-osoite_`:` porttinumero
 
 # Osoitteenkääntöpalvelu
 Edellisessä kuvassa työasemat käyttävät intranet-osoitteita, joista ei voi todellisuudessa käydä suoraan internet-
@@ -111,3 +111,16 @@ silloin, kun ne liikennöivät internettiin. Nykyisin kuitenkin käytetään NAP
 jossa kaikki sisäverkon koneet käyttävät internet liikenteessä reitittimen julkista IP-osoitetta ja
 muutettua porttinumeroa. Tästä saatetaan käyttää myös lyhennettä PAT (Port Address Translation). Arkikielessä terminä
 on yleensä pelkkä NAT.
+
+![Socketit-Page-2 drawio](https://github.com/user-attachments/assets/ca0b675f-e50e-4652-8e33-63d715729bf1)
+
+Kuvassa NAPT-palvelu luo uudet soketit paluupaketteja varten. Niissä vastaanottajana on Reititin-NAPT palvelimen
+julkinen IP-osoite ja jokainen yhteys saa uuden porttinumeron, esim 10 000 eteenpäin. Yhteyksien ylläpito perustuu 
+yksinkertaiseen taulukkoon:
+
+| Alkuperäinen Lähettäjä | Alkuperäinen Vastaanottaja | Muutettu Lähettäjä | Muutettu Vastaanottaja |
+|---|---|---|---|
+192.168.253.100 : 32101 | 135.181.140.230 : 447 | 83.138.183.2 : 10001 | 135.181.140.230 : 447
+192.168.153.150 : 12550 | 135.181.140.230 : 447 | 83.138.183.2 : 10002 | 135.181.140.230 : 447
+
+
