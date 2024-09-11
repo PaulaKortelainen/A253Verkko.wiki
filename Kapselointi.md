@@ -101,3 +101,13 @@ porttinumero. Ensimmäisen viestin yhteydessä palvelin saa tietää, mihin port
 vastataan (return socket). Työaseman porttinumerot ovat **dynaamisia**, joka tarkoittaa sitä, että portiksi valitaan
 jokin yli 1024 oleva portti, joka ei ole muussa käytössä sillä hetkellä. Käytännössä numerot ovat Windows-koneissa yli
 10 000.
+
+# Osoitteenkääntöpalvelu
+Edellisessä kuvassa työasemat käyttävät intranet-osoitteita, joista ei voi todellisuudessa käydä suoraan internet-
+liikennettä. Työaseman IP-osoite pitää vaihtaa julkiseksi IP-osoitteeksi ennen reititystä internettiin. IPv4-
+toteutuksissa tämä tehdään yleensä reitittimeen asennetun NAT-palvelimen (Network Address Translation) avulla. 
+Alkuperäinen NAT toimii siten, että organisaatiolla on esim. 100 kpl julkisia IP-osoitteita, jotka annetaan koneille
+silloin, kun ne liikennöivät internettiin. Nykyisin kuitenkin käytetään NAPT (Network Access and Port Translation), 
+jossa kaikki sisäverkon koneet käyttävät internet liikenteessä reitittimen julkista IP-osoitetta ja
+muutettua porttinumeroa. Tästä saatetaan käyttää myös lyhennettä PAT (Port Address Translation). Arkikielessä terminä
+on yleensä pelkkä NAT.
