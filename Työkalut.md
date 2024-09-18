@@ -25,4 +25,3 @@ NSLOOKUP-komentoa.
 se, että palvelimet vastaavat ICMP Echo -viesteihin ja työasemat eivät.
 
 `ping /?` näyttää komennon syntaksin ja käytettävissä olevat parametrit
-```
