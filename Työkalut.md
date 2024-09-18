@@ -75,3 +75,8 @@ exit            - exit the program
 ```
 `nslookup www.raseko.fi 8.8.8.8` komennolla kysytään Rasekon web-palvelimen tietoja Googlen DNS-palvelimelta 
 `8.8.8.8`.
+
+![DNS drawio](https://github.com/user-attachments/assets/f0f56903-f92e-4dab-8b89-eae9b52d3f97)
+
+Koneen asetuksissa on määritelty käytettävissä olevat DNS-palvelimet. Yleensä ne ovat AD-integroidut oman sisäverkon / DNS-palvelimet. Niiden tehtävänä on vastata oman organisaation koneita koskeviin kyselyihin. Jos kysytään ulkopuolisten (internetissä olevien) koneiden osoitteita, kysely ohjataan oman
+operaattorin DNS-palvelimille. Niiden välimuistista tieto löytyy suurella todennäköisyydellä. Jos tietoa ei saada kysytään osoitetta juuritason palvelimilta.
