@@ -162,4 +162,22 @@ liikenne menee edelleen Rasekon sisäverkon reitittimelle `192.168.66.1`. Seuraa
 on myös nimi, joka kertoo sen kuuluvan DNA:lle **FICIX** (Finnish Commercial Internet Exchange) on suomalaisten 
 internetoperaattoreiden omistama yritys, joka huolehtii operaattoriverkkojen välisestä reitityksestä. 
 
+## ROUTE
+
+Komennon avulla hallitaan Windows-koneen reititystä. Nykyinen reititystaulu saadaan näkyviin komennolla `route print`.
+
+```
+IPv4 Route Table
+===========================================================================
+Active Routes:
+Network Destination        Netmask          Gateway       Interface  Metric
+          0.0.0.0          0.0.0.0    192.168.253.1  192.168.253.105     25
+        127.0.0.0        255.0.0.0         On-link         127.0.0.1    331
+```
+
+Merkintä `0.0.0.0` tarkoittaa mitä tahansa verkkoa tai maskia, jota ei ole erikseen mainittu reititystaulussa, sitä 
+käytetään oletusreititin määrittelyyn. Oletusreitti johtaa aina lähimpään reitittimeen eli oletusyhdyskäytävään (default
+gateway) Gateway-sarakkeessa on sen IP-osoite `192.168.253.1`. Interface-sarakkeessa on sen verkkokortin IP-osoite,
+josta yhteys ko. reitittimeen. Metric-sarake kertoo yhteyden suhteellisen nopeuden. `127.0.0.1`-osoitetta kone
+käyttää keskustellessaan itsensä kanssa. `On-link -merkintä tarkoittaa, ettei yhteyden muodostamiseen tarvita reititintä.
 
