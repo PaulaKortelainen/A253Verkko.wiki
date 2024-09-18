@@ -26,6 +26,27 @@ se, että palvelimet vastaavat ICMP Echo -viesteihin ja työasemat eivät.
 
 `ping /?` näyttää komennon syntaksin ja käytettävissä olevat parametrit
 
+```
+C:\Users\KortelainenPaula>ping /?
+
+Usage: ping [-t] [-a] [-n count] [-l size] [-f] [-i TTL] [-v TOS]
+            [-r count] [-s count] [[-j host-list] | [-k host-list]]
+            [-w timeout] [-R] [-S srcaddr] [-c compartment] [-p]
+            [-4] [-6] target_name
+
+Options:
+    -t             Ping the specified host until stopped.
+                   To see statistics and continue - type Control-Break;
+                   To stop - type Control-C.
+    -a             Resolve addresses to hostnames.
+    -n count       Number of echo requests to send.
+    -l size        Send buffer size.
+    -f             Set Don't Fragment flag in packet (IPv4-only).
+    -i TTL         Time To Live.
+```
+
+Hakasulut `[ ]` tarkoittavat valinnaista (optional) parametria.
+
 ## NSLOOKUP
 Työkalu on tarkoitettu nimenselvitysongelmien hakemiseen. Komennolla on suora ja interaktiivinen tila. 
 `nslookup www.raseko.fi` selvittää oletusnimipalvelimelta, mitä IP-osoitteita kohdejärjestelmä käyttää.
