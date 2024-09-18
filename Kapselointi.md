@@ -127,7 +127,8 @@ yksinkertaiseen taulukkoon:
 Taulukossa ei todellisuudessa muuteta vastaanottajan sokettia. Protokolla mahdollistaa kuitenkin myös sen muuttamisen, jolloin lähettäjän IP-osoite
 ja portit voidaan piilottaa käyttäjiltä. Tätä ominaisuutta ei juurikaan nykyaikana enää käytetä. Tämä on esimerkki ns. dynaamisen osoitteen
 käännöstä, jolla mahdollistetaan asiakkaiden (työasemien) käyttäminen yksityisistä (intranet) osoitteista. Tarvittaessa voidaan myös tehdä ns. staattinen
-osoitteenkääntö, jossa palvelin on sisäverkossa ja käyttää intranet-osoitetta.
+osoitteenkääntö, jossa palvelin on sisäverkossa ja käyttää intranet-osoitetta. Staattisesta osoitteenkäännöstä käytetään myös termiä port
+forwarding.
 
 | Alkuperäinen Lähettäjä | Alkuperäinen Vastaanottaja | Muutettu Lähettäjä | Muutettu Vastaanottaja (staattinen) |
 |---|---|---|---|
