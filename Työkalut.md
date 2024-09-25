@@ -203,7 +203,7 @@ josta yhteys ko. reitittimeen. Metric-sarake kertoo yhteyden suhteellisen nopeud
 käyttää keskustellessaan itsensä kanssa. `On-link` -merkintä tarkoittaa, ettei yhteyden muodostamiseen tarvita reititintä.
 
 ## ARP
-arp -a-komennolla nähdään onko saatu vastaus MAC-osoitetta koskevaan kyselyyn. Jos oman lähiverkon IP-osoitetta vastaavaa MAC-osoitetta ei ole näkyvissä, syynä on yleensä se, että kone ei ole päällä tai fyysinen yhteys on poikki.
+`arp -a` -komennolla nähdään onko saatu vastaus MAC-osoitetta koskevaan kyselyyn. Jos oman lähiverkon IP-osoitetta vastaavaa MAC-osoitetta ei ole näkyvissä, syynä on yleensä se, että kone ei ole päällä tai fyysinen yhteys on poikki.
 
 C:\Windows\System32>arp -a
 
