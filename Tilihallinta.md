@@ -14,6 +14,8 @@ Silloin, kun joudutaan tekemään suuri määrä muutoksia, kannattaa käyttää
 
 ```
 
+💡 Esimerkkiskriptien Excel- ja CSV-tiedostot löytyvät Code-sivulta.
+
 # TEHDÄÄN KÄYTTÄJIÄ csv-tiedostosta
 #==================================
 
