@@ -13,9 +13,6 @@ Silloin, kun joudutaan tekemään suuri määrä muutoksia, kannattaa käyttää
 ### Käyttäjien luonti CSV-tiedoston perusteella
 
 ```
-
-💡 Esimerkkiskriptien Excel- ja CSV-tiedostot löytyvät Code-sivulta.
-
 # TEHDÄÄN KÄYTTÄJIÄ csv-tiedostosta
 #==================================
 
@@ -78,3 +75,5 @@ $Ilmoitus = "Ryhmään" + $Ryhmä + "lisättiin " + $Laskuri + "uutta jäsentä 
 Write-Warning $Ilmoitus
 
 ```
+
+💡 Esimerkkiskriptien Excel- ja CSV-tiedostot löytyvät Code-sivulta.
