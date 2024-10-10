@@ -76,4 +76,4 @@ Write-Warning $Ilmoitus
 
 ```
 
-💡 Esimerkkiskriptien Excel- ja CSV-tiedostot löytyvät Code-sivulta.
+> 💡 Esimerkkiskriptien Excel- ja CSV-tiedostot löytyvät Code-sivulta.
