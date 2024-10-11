@@ -47,7 +47,7 @@ Get-ADUser -Filter * -Properties Description | Export-Csv -Path $Tiedosto -Delim
 ### Käyttäjien lisääminen ryhmään
 
 ```
-# LISÄÄ KÄYTÄJÄT RYHMÄÄN CSV-TIEDOSTOSTA
+# LISÄÄ KÄYTTÄJÄT RYHMÄÄN CSV-TIEDOSTOSTA
 # ========================================
 
 # Tiedoston nimi ja polku
